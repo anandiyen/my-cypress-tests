@@ -1,0 +1,4 @@
+### Test GET Request
+GET https://alb.mfe.sit.cyaraportal.com/contact-point/version
+GET https://alb.mfe.sit.cyaraportal.com/monitor/version
+GET https://alb.phoenix.cyara-qa.com/monitor/version

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestSpecification xmlns="TestSpecification.xsd">
+  <TestCases>
+    <TestCase>
+      <TestCaseName>APITestCaseForImport</TestCaseName>
+      <MediaType>Voice</MediaType>
+      <FolderPath />
+      <Description />
+      <PhoneNo>1200</PhoneNo>
+      <PhoneNoLocal>false</PhoneNoLocal>
+      <LocalCallInfoCountryCode />
+      <LocalCallInfoCountry />
+      <LocalCallInfoCarrier />
+      <LocalCallInfoState />
+      <LocalCallInfoCity />
+      <LocalCallInfoProviderType />
+      <Notes />
+      <AlertMsg />
+      <PreConnectAudio />
+      <AlertFrequency>Once</AlertFrequency>
+      <MinorThresholdCriticalCount>3</MinorThresholdCriticalCount>
+      <MajorThresholdCriticalCount>1</MajorThresholdCriticalCount>
+      <DataInputs />
+      <Steps>
+        <RingingStep>
+          <MinPauseTime>0</MinPauseTime>
+          <MaxPauseTime>0</MaxPauseTime>
+          <MinorThresholdTime>5</MinorThresholdTime>
+          <MajorThresholdTime>10</MajorThresholdTime>
+        </RingingStep>
+      </Steps>
+    </TestCase>
+  </TestCases>
+</TestSpecification>
